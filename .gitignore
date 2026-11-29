@@ -1,0 +1,7 @@
+/mysh
+/mysh-debug
+/build/
+/build-debug/
+*.o
+*.out
+vgcore.*
