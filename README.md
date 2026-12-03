@@ -1,12 +1,10 @@
 # mysh — учебный командный интерпретатор для UNIX/Linux
 
-Командный интерпретатор на языке **C23** с использованием системных вызовов **POSIX.1-2008**.
-
 ## Сборка и тестирование
 
 ```bash
-make              # релизная сборка ./mysh (-std=c23 -Wall -Wextra)
-make debug        # отладочная сборка ./mysh-debug (-g -fsanitize=address,undefined)
+make              # релизная сборка ./mysh 
+make debug        # отладочная сборка ./mysh-debug 
 make test         # запуск автоматизированных тестов
 make clean        # очистка артефактов сборки
 ```
